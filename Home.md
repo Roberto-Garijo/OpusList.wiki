@@ -96,3 +96,5 @@ Naming conventions of visual components.
 **Don’t Repeat Yourself (DRY)**:**7**-10
 
 Búsqueda de patrones de código repetido que se puedan simplificar en un método.
+
+## Reviewing Jorge Collado’s code ‘OpusList’.
